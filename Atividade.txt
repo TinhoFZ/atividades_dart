@@ -1,0 +1,5 @@
+Funcionários 
+       Gerente
+       Caixa
+       Atendente
+Crie uma classe abstrata como "deposito" dessas classes para executar na main.
