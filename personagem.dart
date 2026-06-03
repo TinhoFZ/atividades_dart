@@ -1,4 +1,4 @@
- class Personagem {
+abstract class Personagem {
   String nome;
 
   Personagem(this.nome);
